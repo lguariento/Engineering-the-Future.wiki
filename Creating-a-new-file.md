@@ -1,5 +1,5 @@
 * In your repository, browse to the folder where you want to create a file.
-* Above the file list, click *Create new file*.
+* Above the file list, click **Create new file**.
 
 ![](https://help.github.com/assets/images/help/repository/create_new_file.png)
 
