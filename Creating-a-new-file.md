@@ -16,8 +16,8 @@
 
 ![](https://help.github.com/assets/images/help/repository/write-commit-message-quick-pull.png)
 
-7. Below the commit message fields, select the *'create a new branch...'* option. In this was, you'll create a new pull request,
+7. Below the commit message fields, select the *'create a new branch...'* option, type in a meaningful name for your new branch and click *'proposed new file'*. In this way, you'll create a new pull request. This means that the administrator of the respository will see your proposed file and will add it (merge) to the 'master' branch of the repository.
 
 ![](https://help.github.com/assets/images/help/repository/new-file-commit-button.png)
 
-See the [glossary](https://github.com/lguariento/Engineering-the-Future/wiki/Glossary) for an explanation of the terms 'commit', 'branch', 'pull' and 'pull request'.
+See the [glossary](https://github.com/lguariento/Engineering-the-Future/wiki/Glossary) for an explanation of the terms 'commit', 'branch', 'pull', and 'pull request'.
