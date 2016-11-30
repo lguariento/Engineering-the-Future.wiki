@@ -1,5 +1,8 @@
 1. In your repository, browse to the folder where you want to create a file.
 2. Above the file list, click Create new file. 
+
+[](https://help.github.com/assets/images/help/repository/create_new_file.png)
+
 3. In the file name field, type the name and extension for the file. To create subdirectories, type the / directory separator. 
 4. On the Edit new file tab, add content to the file.
 5. To review the new content, click Preview.
