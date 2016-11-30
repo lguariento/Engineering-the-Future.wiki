@@ -4,6 +4,6 @@
 
 ![](https://github.com/lguariento/Engineering-the-Future/blob/master/images/guide/edit.jpg)
 
-For formatting the text we use a language called Markdown. For instance, if you want to write something in italics just sorrund the word / group of words with a '_' or a '*' (e.g. '_italic_'
+For formatting the text we use a language called Markdown. For instance, if you want to write something in italics just sorrund the word / group of words with a `_` or a `*` (e.g. `_this will be transformed into italic_`)
 
 We strongly recommend you to read [this guide](https://guides.github.com/features/mastering-markdown/) on Markdown, which is is a very easy marking language which allows you to 
