@@ -4,6 +4,8 @@
 4. On the Edit new file tab, add content to the file.
 5. To review the new content, click Preview.
 6. At the bottom of the page, type a short, meaningful commit message that describes the change you made to the file.
-7. Below the commit message fields, select the 'create a new branch...' option.
+7. Below the commit message fields, select the 'create a new branch...' option. In this was, you'll create a new pull request,
 
-By 'committing' this new file you 
+![](https://help.github.com/assets/images/help/repository/new-file-commit-button.png)
+
+See the [glossary](https://github.com/lguariento/Engineering-the-Future/wiki/Glossary) for an explanation of the terms 'commit', 'branch', 'pull' and 'pull request'.
