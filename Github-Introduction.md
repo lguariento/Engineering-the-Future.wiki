@@ -1,6 +1,6 @@
-Set up a Github account
+# # Set up a Github account
 
-What is Github?
+# # What is Github?
 
 # # Why are we using Github?
 
